@@ -1,5 +1,4 @@
-# B.E
-TREND ANALYSIS AND PREDICTION OF RANIFALL IN TAMILNADU
+# TREND ANALYSIS AND PREDICTION OF RANIFALL IN TAMILNADU
 📄 Abstract
 Rainfall plays a crucial role in the hydrological cycle and exhibits significant temporal variability across land surfaces. While agriculture heavily depends on rainfall, its occurrence is often unpredictable and erratic, leading to adverse impacts on cropping systems and depletion of natural water resources.
 
